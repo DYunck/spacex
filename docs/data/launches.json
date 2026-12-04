@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-03T11:02-05:00",
+ "fetched": "2026-12-04T03:59-05:00",
  "launches": [
   {
    "name": "Falcon 9 Block 5 | CHORUS",
@@ -27,9 +27,9 @@
   },
   {
    "name": "Falcon 9 Block 5 | OneWeb 21",
-   "net": "2026-12-06T15:44:00Z",
-   "status": "TBC",
-   "status_name": "To Be Confirmed",
+   "net": "2026-12-06T15:54:00Z",
+   "status": "Go",
+   "status_name": "Go for Launch",
    "rocket": "Falcon 9",
    "mission": "OneWeb 21",
    "mission_type": "Communications",
@@ -39,9 +39,9 @@
   },
   {
    "name": "Falcon 9 Block 5 | NROL-53",
-   "net": "2026-12-10T13:50:00Z",
-   "status": "TBC",
-   "status_name": "To Be Confirmed",
+   "net": "2026-12-10T14:01:00Z",
+   "status": "Go",
+   "status_name": "Go for Launch",
    "rocket": "Falcon 9",
    "mission": "NROL-53",
    "mission_type": "Government/Top Secret",
@@ -110,6 +110,18 @@
    "location": "Vandenberg SFB, CA, USA"
   },
   {
+   "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+   "net": "2026-12-31T00:00:00Z",
+   "status": "TBD",
+   "status_name": "To Be Determined",
+   "rocket": "Starship",
+   "mission": "Starlink Group 31-3 (Starship Flight 16)",
+   "mission_type": "Communications",
+   "orbit": "LEO",
+   "pad": "Orbital Launch Pad 2",
+   "location": "SpaceX Starbase, TX, USA"
+  },
+  {
    "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer A",
    "net": "2026-12-31T00:00:00Z",
    "status": "TBD",
@@ -128,18 +140,6 @@
    "status_name": "To Be Determined",
    "rocket": "Falcon 9",
    "mission": "SDA Tranche 1 Tracking Layer C",
-   "mission_type": "Government/Top Secret",
-   "orbit": "PO",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA"
-  },
-  {
-   "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer D",
-   "net": "2026-12-31T00:00:00Z",
-   "status": "TBD",
-   "status_name": "To Be Determined",
-   "rocket": "Falcon 9",
-   "mission": "SDA Tranche 1 Tracking Layer D",
    "mission_type": "Government/Top Secret",
    "orbit": "PO",
    "pad": "Space Launch Complex 4E",
