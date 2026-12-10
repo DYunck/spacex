@@ -1,12 +1,12 @@
 {
  "targets": {
   "low": 70.0,
-  "mean": 255.19263,
-  "median": 247.5,
+  "mean": 253.03384,
+  "median": 245.0,
   "high": 800.0,
-  "current": 135.125
+  "current": 137.98
  },
- "count": 38,
+ "count": 39,
  "rating_key": "buy",
  "rating_mean": 1.68293,
  "mix": {
@@ -14,7 +14,7 @@
   "buy": 25,
   "hold": 6,
   "sell": 2,
-  "strongSell": 0
+  "strongSell": 1
  },
  "changes": [
   {
