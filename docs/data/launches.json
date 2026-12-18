@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-18T13:20-05:00",
+ "fetched": "2026-12-18T17:24-05:00",
  "launches": [
   {
    "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
@@ -39,7 +39,7 @@
   },
   {
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-   "net": "2026-12-22T20:16:00Z",
+   "net": "2026-12-23T20:02:00Z",
    "status": "Go",
    "status_name": "Go for Launch",
    "rocket": "Falcon 9",
@@ -50,12 +50,12 @@
    "location": "Vandenberg SFB, CA, USA"
   },
   {
-   "name": "Falcon 9 Block 5 | USSF-xxx (\"R-9\")",
+   "name": "Falcon 9 Block 5 | USSF-494",
    "net": "2026-12-28T01:48:00Z",
-   "status": "TBC",
-   "status_name": "To Be Confirmed",
+   "status": "Go",
+   "status_name": "Go for Launch",
    "rocket": "Falcon 9",
-   "mission": "USSF-xxx (\"R-9\")",
+   "mission": "USSF-494",
    "mission_type": "Government/Top Secret",
    "orbit": "LEO",
    "pad": "Space Launch Complex 4E",
