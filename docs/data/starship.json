@@ -1,5 +1,14 @@
 [
  {
+  "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+  "net": "2026-12-21T21:13:56Z",
+  "status": "In Flight",
+  "status_name": "Launch in Flight",
+  "failreason": "",
+  "mission": "Starlink Group 31-3 (Starship Flight 16)",
+  "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster\u2019s primary objective on Flight 16 will be executing a successful launch, ascent, stage separation, boostback burn, and return to the launch site for catch. This will potentially become the 1st ever orbital launch vehicle to fully recover all hardware stages.\r\n\r\nStarship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly expand the network's capacity and user speeds. Each Starlink V3 satellite will add 1 Tbps of capacity to the constellation. 3 of the satellites have been modified with a suite of cameras to scan Starship\u2019s heatshield and transmit imagery down to operators."
+ },
+ {
   "name": "Starship | Starlink Group 31-2 (Starship Flight 15)",
   "net": "2026-11-13T22:47:36Z",
   "status": "Success",

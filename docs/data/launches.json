@@ -1,35 +1,11 @@
 {
- "fetched": "2026-12-18T17:24-05:00",
+ "fetched": "2026-12-21T16:49-05:00",
  "launches": [
   {
-   "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-   "net": "2026-12-19T08:53:00Z",
-   "status": "Go",
-   "status_name": "Go for Launch",
-   "rocket": "Falcon 9",
-   "mission": "Amazon Leo (LF-04)",
-   "mission_type": "Communications",
-   "orbit": "LEO",
-   "pad": "Space Launch Complex 40",
-   "location": "Cape Canaveral SFS, FL, USA"
-  },
-  {
-   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "net": "2026-12-20T20:45:00Z",
-   "status": "Go",
-   "status_name": "Go for Launch",
-   "rocket": "Falcon 9",
-   "mission": "Starlink Group 15-21",
-   "mission_type": "Communications",
-   "orbit": "LEO",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA"
-  },
-  {
    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-   "net": "2026-12-20T21:00:00Z",
-   "status": "Go",
-   "status_name": "Go for Launch",
+   "net": "2026-12-21T21:13:56Z",
+   "status": "In Flight",
+   "status_name": "Launch in Flight",
    "rocket": "Starship",
    "mission": "Starlink Group 31-3 (Starship Flight 16)",
    "mission_type": "Communications",
@@ -38,12 +14,12 @@
    "location": "SpaceX Starbase, TX, USA"
   },
   {
-   "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
    "net": "2026-12-23T20:02:00Z",
    "status": "Go",
    "status_name": "Go for Launch",
    "rocket": "Falcon 9",
-   "mission": "Starlink Group 15-19",
+   "mission": "Starlink Group 15-21",
    "mission_type": "Communications",
    "orbit": "LEO",
    "pad": "Space Launch Complex 4E",
@@ -57,6 +33,18 @@
    "rocket": "Falcon 9",
    "mission": "USSF-494",
    "mission_type": "Government/Top Secret",
+   "orbit": "LEO",
+   "pad": "Space Launch Complex 4E",
+   "location": "Vandenberg SFB, CA, USA"
+  },
+  {
+   "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+   "net": "2026-12-30T18:21:00Z",
+   "status": "Go",
+   "status_name": "Go for Launch",
+   "rocket": "Falcon 9",
+   "mission": "Starlink Group 15-19",
+   "mission_type": "Communications",
    "orbit": "LEO",
    "pad": "Space Launch Complex 4E",
    "location": "Vandenberg SFB, CA, USA"
@@ -82,7 +70,19 @@
    "mission": "Amazon Leo (LF-05)",
    "mission_type": "Communications",
    "orbit": "LEO",
-   "pad": "Unknown Pad",
+   "pad": "Space Launch Complex 40",
+   "location": "Cape Canaveral SFS, FL, USA"
+  },
+  {
+   "name": "Falcon 9 Block 5 | Amazon Leo (LF-06)",
+   "net": "2027-01-31T00:00:00Z",
+   "status": "TBD",
+   "status_name": "To Be Determined",
+   "rocket": "Falcon 9",
+   "mission": "Amazon Leo (LF-06)",
+   "mission_type": "Communications",
+   "orbit": "LEO",
+   "pad": "Space Launch Complex 40",
    "location": "Cape Canaveral SFS, FL, USA"
   },
   {
