@@ -1,10 +1,10 @@
 {
  "targets": {
   "low": 70.0,
-  "mean": 251.358,
+  "mean": 252.233,
   "median": 235.0,
   "high": 800.0,
-  "current": 150.35
+  "current": 156.01
  },
  "count": 40,
  "rating_key": "buy",
@@ -17,51 +17,6 @@
   "strongSell": 1
  },
  "changes": [
-  {
-   "date": "2026-12-07",
-   "firm": "Macquarie",
-   "to": "Outperform",
-   "from": "Outperform",
-   "action": "main",
-   "target": 265.0,
-   "prior_target": 265.0
-  },
-  {
-   "date": "2026-11-23",
-   "firm": "Jefferies",
-   "to": "Buy",
-   "from": "",
-   "action": "init",
-   "target": 210.0,
-   "prior_target": 0.0
-  },
-  {
-   "date": "2026-11-20",
-   "firm": "HSBC",
-   "to": "Hold",
-   "from": "Hold",
-   "action": "reit",
-   "target": 150.0,
-   "prior_target": 150.0
-  },
-  {
-   "date": "2026-11-17",
-   "firm": "Cantor Fitzgerald",
-   "to": "Overweight",
-   "from": "Overweight",
-   "action": "reit",
-   "target": 345.0,
-   "prior_target": 345.0
-  },
-  {
-   "date": "2026-11-16",
-   "firm": "RBC Capital",
-   "to": "Outperform",
-   "from": "Outperform",
-   "action": "reit",
-   "target": 225.0,
-   "prior_target": 225.0
-  },
   {
    "date": "2026-11-05",
    "firm": "China Renaissance",
@@ -106,6 +61,51 @@
    "action": "main",
    "target": 230.0,
    "prior_target": 210.0
+  },
+  {
+   "date": "2026-10-21",
+   "firm": "Citigroup",
+   "to": "Buy",
+   "from": "Buy",
+   "action": "main",
+   "target": 240.0,
+   "prior_target": 200.0
+  },
+  {
+   "date": "2026-10-21",
+   "firm": "Barclays",
+   "to": "Overweight",
+   "from": "Overweight",
+   "action": "main",
+   "target": 300.0,
+   "prior_target": 254.0
+  },
+  {
+   "date": "2026-10-21",
+   "firm": "JP Morgan",
+   "to": "Overweight",
+   "from": "Overweight",
+   "action": "main",
+   "target": 500.0,
+   "prior_target": 240.0
+  },
+  {
+   "date": "2026-10-21",
+   "firm": "Evercore ISI Group",
+   "to": "Outperform",
+   "from": "Outperform",
+   "action": "main",
+   "target": 300.0,
+   "prior_target": 275.0
+  },
+  {
+   "date": "2026-10-21",
+   "firm": "Wells Fargo",
+   "to": "Overweight",
+   "from": "Overweight",
+   "action": "main",
+   "target": 274.0,
+   "prior_target": 214.0
   }
  ]
 }
