@@ -1,9 +1,9 @@
 {
- "fetched": "2026-12-23T19:44-05:00",
+ "fetched": "2026-12-24T14:39-05:00",
  "launches": [
   {
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "net": "2026-12-24T19:47:00Z",
+   "net": "2026-12-26T19:18:00Z",
    "status": "Go",
    "status_name": "Go for Launch",
    "rocket": "Falcon 9",
@@ -15,7 +15,7 @@
   },
   {
    "name": "Falcon 9 Block 5 | USSF-494",
-   "net": "2026-12-28T01:48:00Z",
+   "net": "2026-12-30T01:20:00Z",
    "status": "Go",
    "status_name": "Go for Launch",
    "rocket": "Falcon 9",
@@ -27,24 +27,12 @@
   },
   {
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-   "net": "2026-12-30T18:21:00Z",
+   "net": "2027-01-02T17:38:00Z",
    "status": "Go",
    "status_name": "Go for Launch",
    "rocket": "Falcon 9",
    "mission": "Starlink Group 15-19",
    "mission_type": "Communications",
-   "orbit": "LEO",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA"
-  },
-  {
-   "name": "Falcon 9 Block 5 | NROL-195",
-   "net": "2027-01-03T08:50:00Z",
-   "status": "TBC",
-   "status_name": "To Be Confirmed",
-   "rocket": "Falcon 9",
-   "mission": "NROL-195",
-   "mission_type": "Government/Top Secret",
    "orbit": "LEO",
    "pad": "Space Launch Complex 4E",
    "location": "Vandenberg SFB, CA, USA"
@@ -84,6 +72,18 @@
    "orbit": "LEO",
    "pad": "Space Launch Complex 40",
    "location": "Cape Canaveral SFS, FL, USA"
+  },
+  {
+   "name": "Falcon 9 Block 5 | NROL-195",
+   "net": "2027-01-31T00:00:00Z",
+   "status": "TBD",
+   "status_name": "To Be Determined",
+   "rocket": "Falcon 9",
+   "mission": "NROL-195",
+   "mission_type": "Government/Top Secret",
+   "orbit": "LEO",
+   "pad": "Space Launch Complex 4E",
+   "location": "Vandenberg SFB, CA, USA"
   },
   {
    "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer C",

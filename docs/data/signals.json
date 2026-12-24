@@ -12,5 +12,13 @@
   "right_5d": false,
   "after_10d": 6.72,
   "right_10d": false
+ },
+ {
+  "time": "2026-12-24T14:39-05:00",
+  "label": "Bullish",
+  "score": 43,
+  "price": 155.1,
+  "direction": "up",
+  "headline": "Conditions favor buying calls"
  }
 ]
