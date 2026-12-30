@@ -1,18 +1,6 @@
 {
- "fetched": "2026-12-29T15:56-05:00",
+ "fetched": "2026-12-29T21:10-05:00",
  "launches": [
-  {
-   "name": "Falcon 9 Block 5 | USSF-494",
-   "net": "2026-12-30T01:28:11Z",
-   "status": "Go",
-   "status_name": "Go for Launch",
-   "rocket": "Falcon 9",
-   "mission": "USSF-494",
-   "mission_type": "Government/Top Secret",
-   "orbit": "LEO",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA"
-  },
   {
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
    "net": "2027-01-02T17:38:00Z",
@@ -21,6 +9,18 @@
    "rocket": "Falcon 9",
    "mission": "Starlink Group 15-19",
    "mission_type": "Communications",
+   "orbit": "LEO",
+   "pad": "Space Launch Complex 4E",
+   "location": "Vandenberg SFB, CA, USA"
+  },
+  {
+   "name": "Falcon 9 Block 5 | USSF-494",
+   "net": "2027-01-04T00:11:00Z",
+   "status": "Go",
+   "status_name": "Go for Launch",
+   "rocket": "Falcon 9",
+   "mission": "USSF-494",
+   "mission_type": "Government/Top Secret",
    "orbit": "LEO",
    "pad": "Space Launch Complex 4E",
    "location": "Vandenberg SFB, CA, USA"
